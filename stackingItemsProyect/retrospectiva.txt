@@ -1,0 +1,28 @@
+Enlace repositorio: 
+
+1. ¿Cuáles fueron los mini-ciclos definidos? Justifíquenlos.
+Mini ciclo 1: Estudio general del proyecto, diagrama de clases para establecer una base de diseño clara y extensible antes de iniciar la implementación.
+Mini ciclo 2: Atributos y constructor de clases porque permiten dejar listo el estado inicial del sistema.
+Mini ciclo 3: visibilidad para probar el simulador en modo visible e invisible desde etapas tempranas.
+Mini ciclo 4: comportamiento relacionado a las tazas porque son un comportamiento especifico comun. 
+MIni ciclo 5: comportamiento relacionado a las tapas ya teniendo las tazas se puede continuar con el comportamiento comun de las tapas. 
+Mini ciclo 6:comportamiento relacionado a la torre porque son métodos que afectan la estructura completa y ya tendriamos los demas comportamientos aca. 
+Mini ciclo 7: consultas generales porque son metodos que no modifican el estado sino que reportan información del simulador
+
+2. ¿Cuál es el estado actual del proyecto en términos de mini-ciclos? ¿por qué?
+Vamos en el mini ciclo 3 por limitaciones de tiempo y porque priorizamos dejar estable la estructura base, 
+el constructor y la visibilidad antes de continuar con comportamientos más dificiles.
+3. ¿Cuál fue el tiempo total invertido por cada uno de ustedes? (Horas/Hombre)
+8/Niviayo
+8/solano 
+4. ¿Cuál consideran fue el mayor logro? ¿Por qué?
+completar los miniciclos que llevamos hasta el momento porque vemos que estan funcionando. 
+5. ¿Cuál consideran que fue el mayor problema técnico? ¿Qué hicieron para resolverlo?
+Entender los métodos correctos para agregar y quitar tazas. 
+Lo resolvimos revisando el diagrama de clases y ajustando los métodos paso a paso.
+6. ¿Qué hicieron bien como equipo? ¿Qué se comprometen a hacer para mejorar los resultados?
+Dividimos bien el trabajo y nos compromentemos a mejorar el tiempo que invertimos en el proyecto 
+7. Considerando las prácticas XP incluidas en los laboratorios. ¿cuál fue la más útil? ¿por qué?
+pair programing porque nos permite tomar las desiciones juntas y entender el funcionamiento de cada cosa. 
+8. ¿Qué referencias usaron? ¿Cuál fue la más útil? Incluyan citas con estándares adecuados.
+Oracle Corporation. (2023). Java Platform, Standard Edition 17 API Specification. https://docs.oracle.com/en/java/javase/17/docs/api/
